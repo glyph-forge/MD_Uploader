@@ -99,7 +99,7 @@ zip-utils.js      чтение и запись ZIP (с защитой от zip-�
 ## Поддержка
 
 - Ошибки и предложения: [Issues](https://github.com/glyph-forge/MD_Uploader/issues). К сообщению об ошибке приложите журнал очереди и версию из шапки.
-- Связь: {{SUPPORT_CONTACT}}
+- Связь: <awudewicipiz14@gmail.com>
 
 Если расширение сэкономило вам время, поддержать автора можно здесь: {{DONATE_URL}}
 
