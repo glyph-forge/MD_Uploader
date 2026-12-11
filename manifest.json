@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Rulate MD Uploader",
+  "version": "2.6.1",
+  "description": "Подготовка и загрузка глав на tl.rulate.ru: EPUB-сплиттер, EPUB → MD, публикация и очередь книг",
+  "permissions": [
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://tl.rulate.ru/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Открыть Rulate MD Uploader",
+    "default_icon": {
+      "16": "icon16.png",
+      "32": "icon32.png"
+    }
+  },
+  "minimum_chrome_version": "116",
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "homepage_url": "https://github.com/yelyzavetazv-wq/Rulate_MD_Uploader"
+}
