@@ -43,10 +43,10 @@
 
 ## Контакты
 
-{{SUPPORT_CONTACT}}
+[Написать на почту](mailto:awudewicipiz14@gmail.com)
 
 ---
 
 ## Privacy Policy (summary in English)
 
-Rulate MD Uploader runs entirely in your browser. It has no server, no analytics and shares no data with third parties. Settings, queue state, file-status history and handles to folders you select are stored locally (`chrome.storage`, IndexedDB). Chapter text from your files is sent only to tl.rulate.ru, only when you start publishing, using the login session you already have in the browser; the extension cannot read your password or cookies. It does not load remote code. Host access is limited to `https://tl.rulate.ru/*`. Contact: {{SUPPORT_CONTACT}}
+Rulate MD Uploader runs entirely in your browser. It has no server, no analytics and shares no data with third parties. Settings, queue state, file-status history and handles to folders you select are stored locally (`chrome.storage`, IndexedDB). Chapter text from your files is sent only to tl.rulate.ru, only when you start publishing, using the login session you already have in the browser; the extension cannot read your password or cookies. It does not load remote code. Host access is limited to `https://tl.rulate.ru/*`. Contact: <awudewicipiz14@gmail.com>
