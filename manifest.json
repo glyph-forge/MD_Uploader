@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Rulate MD Uploader",
-  "version": "2.6.1",
+  "version": "2.7.0",
   "description": "Подготовка и загрузка глав на tl.rulate.ru: EPUB-сплиттер, EPUB → MD, публикация и очередь книг",
   "permissions": [
     "scripting",
